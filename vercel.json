@@ -1,0 +1,11 @@
+{
+  "builds": [
+    {
+      "src": "JSFrontend/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "JSFrontend/$1" }
+  ]
+}
